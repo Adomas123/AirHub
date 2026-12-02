@@ -32,7 +32,7 @@ local RequiredDistance, Typing, Running, ServiceConnections, Animation, Original
 getgenv().AirHub.Aimbot = {
 	Settings = {
 		Enabled = false,
-		TeamCheck = false,
+		TeamCheck = true,
 		AliveCheck = true,
 		WallCheck = false,
 		Sensitivity = 0, -- Animation length (in seconds) before fully locking onto target
